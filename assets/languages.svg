@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="184" viewBox="0 0 460 184" role="img" aria-label="Languages in my recent work, 2025 to 2026, private repositories included: TypeScript 93.7%, JavaScript 2.6%, CSS 2.1%, Python 0.9%, Prisma 0.7%">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:19px;font-weight:600;fill:#F0F6FC}.s{font-size:14px;fill:#9DA7B3}.l{font-size:14px;fill:#D1D9E0}</style>
+<rect width="460" height="184" rx="10" fill="#151B23"/>
+<text x="28" y="40" class="t">Languages in my recent work</text>
+<text x="28" y="63" class="s">My 2025 and 2026 commits, private repos included</text>
+<clipPath id="b"><rect x="28" y="84" width="404" height="14" rx="7"/></clipPath><g clip-path="url(#b)"><rect x="28.0" y="84" width="378.5" height="14" fill="#3178C6"/><rect x="406.5" y="84" width="10.5" height="14" fill="#F1E05A"/><rect x="417.1" y="84" width="8.5" height="14" fill="#A371F7"/><rect x="425.5" y="84" width="3.6" height="14" fill="#4FA36B"/><rect x="429.2" y="84" width="2.8" height="14" fill="#5EC4C0"/></g>
+<circle cx="34" cy="128" r="6" fill="#3178C6"/><text x="48" y="133" class="l">TypeScript 93.7%</text><circle cx="192" cy="128" r="6" fill="#F1E05A"/><text x="206" y="133" class="l">JavaScript 2.6%</text><circle cx="338" cy="128" r="6" fill="#A371F7"/><text x="352" y="133" class="l">CSS 2.1%</text><circle cx="34" cy="156" r="6" fill="#4FA36B"/><text x="48" y="161" class="l">Python 0.9%</text><circle cx="192" cy="156" r="6" fill="#5EC4C0"/><text x="206" y="161" class="l">Prisma 0.7%</text>
+</svg>

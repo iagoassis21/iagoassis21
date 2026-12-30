@@ -1,69 +1,48 @@
-<div align="center"> 
+# Hi, I'm Iago <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/blastoise.gif" alt="" height="48">
 
-<a href="https://fontmeme.com/pt/fonte-de-pokemon/"><img src="https://fontmeme.com/permalink/211027/ae01e0ef0c30579981eefc2dca9c4cbb.png" alt="fonte-de-pokemon" border="0"></a>
+**Full-stack developer and ServiceNow consultant**, based in Goiânia, Brazil.
 
-![Profile views](https://gpvc.arturio.dev/iagoassis21)
+I work at ALTASNET, where I implement ServiceNow and build web applications from the data model to production. I have a degree in Software Engineering.
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/iago-goncalves/) [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iago_gonsalves/)
 
-<div align="center">
+## ServiceNow <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/gengar.gif" alt="" height="48">
 
-## [![About Me](https://fontmeme.com/permalink/211027/f15c79215e82179551a6d874ccb6abb0.png)](https://fontmeme.com/pt/fonte-de-pokemon/) ![Blastoise](https://img.pokemondb.net/sprites/black-white/anim/normal/blastoise.gif)
-  
-</div>
+I have worked with ITSM, Discovery and Vulnerability Response integrated with Qualys. I'm now expanding into Security Operations.
 
-  - 👨🏽‍💻 Hi my name is **Iago** and I'm a **Front-End Developer!**
+**Certifications**
 
-  - 📚 I’m currently studying: **Front-end and Back-end with React.js, Next.js, Node.js, Javascript and Typescript.**
+- Certified System Administrator (CSA)
+- Certified Application Developer (CAD)
+- Certified Implementation Specialist (CIS):
+  - IT Service Management
+  - Customer Service Management
+  - Data Foundations (CMDB and CSDM)
+  - Vulnerability Response
 
-  - ℹ️ Hobbies: **Games 🎮 | Music 🎧 | Watch Sports 🏎️⚽🏐🏀**
+## Development <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/gardevoir.gif" alt="" height="48">
 
-  - 📫 How to reach me: **iagoassis1533@gmail.com**
+**Front-end**
 
-<div align="center"> 
-  
-## [![Github Analytics](https://fontmeme.com/permalink/211027/be6fb00c112c4f841169e0e77ea27a3a.png)](https://fontmeme.com/pt/fonte-de-pokemon/) ![Gengar](https://img.pokemondb.net/sprites/black-white/anim/normal/gengar.gif)
-  
-<p>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=iagoassis21&show_icons=true&theme=gruvbox_light&hide_border=true" alt="iagoassis21" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs?username=iagoassis21&show_icons=true&theme=gruvbox_light&layout=compact&hide_border=true" alt=iagoassis21" />
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B7285?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-</div>
+**Back-end and data**
 
-<div align="center">
-                   
-## [![Tech Stack](https://fontmeme.com/permalink/211027/50b50884f8ad587c57f541cd88670895.png)](https://fontmeme.com/pt/fonte-de-pokemon/) ![Gardevoir](https://img.pokemondb.net/sprites/black-white/anim/normal/gardevoir.gif)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React.js](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router Dom](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![SQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-<br /><br />
-![Git](https://img.shields.io/badge/Git-E34F26?style=for-the-badge&logo=git&logoColor=white)
-[![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iagoassis21)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-<br /><br />
-![VSCode](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-30363D?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-2F7D32?style=flat-square&logo=mongodb&logoColor=white)
 
-## [![Tech Stack](https://fontmeme.com/permalink/220906/e6ea5622cd874c32b1606a08b858e491.png)](https://fontmeme.com/pt/fonte-de-pokemon/) ![Psyduck](https://img.pokemondb.net/sprites/black-white/anim/normal/psyduck.gif)
-![Javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-                   
-</div>
+**Tools**
 
-<div align="center">
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-D9432A?style=flat-square&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
-## [![Socials](https://fontmeme.com/permalink/211027/79dbaf06524adc6d95cc6e4e17cbf777.png)](https://fontmeme.com/pt/fonte-de-pokemon/) ![Vaporeon](https://img.pokemondb.net/sprites/black-white/anim/normal/vaporeon.gif)
-<a href="https://www.linkedin.com/in/iago-goncalves/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"></a>
-<a href="https://www.instagram.com/iago_gonsalves/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+Most of my recent work is in private repositories, so you won't find it listed here.
 
-</div>
+<img src="assets/languages.svg" alt="Languages in my recent work, 2025 to 2026, private repositories included: TypeScript 93.7%, JavaScript 2.6%, CSS 2.1%, Python 0.9%, Prisma 0.7%" width="460">
 
-<div align="center">
-                   
-## [![Favorite Repo's](https://fontmeme.com/permalink/211029/ca7c57ba244e74616ef9c50e90047114.png)](https://fontmeme.com/pt/fonte-de-pokemon/) ![Lucario](https://img.pokemondb.net/sprites/black-white/anim/normal/lucario.gif)              
-</div>
+## Projects <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/lucario.gif" alt="" height="48">
+
+- **[flight-recap](https://github.com/iagoassis21/flight-recap)**: turns your flights of the year into a vertical video with a 3D globe. It comes with a prompt and a Python generator.
+- **[Wallet-Expenses](https://github.com/iagoassis21/Wallet-Expenses)**: expense tracker with currency conversion, built with React and Redux.
+
+## Off the keyboard <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/vaporeon.gif" alt="" height="48">
+
+Games, music, Formula 1, football, volleyball and basketball.
