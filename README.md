@@ -6,11 +6,11 @@ Hi, I'm **Iago**, a **full-stack developer and ServiceNow consultant** based in 
 
 I work at ALTASNET, where I implement ServiceNow and build web applications from the data model to production. I have a degree in Software Engineering.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/iago-goncalves/) [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iago_gonsalves/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/iago-goncalves/)
 
 <h2 align="center"><img src="assets/titles/servicenow.png" alt="ServiceNow" width="194"> <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/gengar.gif" alt="" height="48"></h2>
 
-I have worked with ITSM, Discovery and Vulnerability Response integrated with Qualys. I'm now expanding into Security Operations.
+I have worked with ITSM, Discovery and Vulnerability Response integrated with Qualys. My current focus is Security Operations.
 
 **Certifications**
 
@@ -21,6 +21,7 @@ I have worked with ITSM, Discovery and Vulnerability Response integrated with Qu
   - Customer Service Management
   - Data Foundations (CMDB and CSDM)
   - Vulnerability Response
+  - Security Incident Response
 
 <h2 align="center"><img src="assets/titles/stack.png" alt="Tech Stack" width="187"> <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/gardevoir.gif" alt="" height="48"></h2>
 
@@ -36,15 +37,6 @@ I have worked with ITSM, Discovery and Vulnerability Response integrated with Qu
 
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-D9432A?style=flat-square&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
-Most of my recent work is in private repositories, so you won't find it listed here.
-
-<img src="assets/languages.svg" alt="Languages in my recent work, 2025 to 2026, private repositories included: TypeScript 93.7%, JavaScript 2.6%, CSS 2.1%, Python 0.9%, Prisma 0.7%" width="460">
-
-<h2 align="center"><img src="assets/titles/projects.png" alt="Projects" width="150"> <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/lucario.gif" alt="" height="48"></h2>
-
-- **[flight-recap](https://github.com/iagoassis21/flight-recap)**: turns your flights of the year into a vertical video with a 3D globe. It comes with a prompt and a Python generator.
-- **[Wallet-Expenses](https://github.com/iagoassis21/Wallet-Expenses)**: expense tracker with currency conversion, built with React and Redux.
-
 <h2 align="center"><img src="assets/titles/hobbies.png" alt="Hobbies" width="124"> <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/vaporeon.gif" alt="" height="48"></h2>
 
-Games, music, Formula 1, football, volleyball and basketball.
+Games, music, Formula 1, football and volleyball.
